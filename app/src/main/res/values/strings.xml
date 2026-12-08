@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GridBot AI</string>
+    <string name="accessibility_service_label">GridBot AI Screen Solver</string>
+    <string name="accessibility_service_description">Reads the puzzle board when you tap Solve, verifies shape and number rules with AI, and draws the solution on screen.</string>
+</resources>

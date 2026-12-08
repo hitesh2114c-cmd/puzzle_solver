@@ -1,0 +1,6 @@
+{
+  "name": "GridBot AI",
+  "description": "AI screen-reading puzzle solver bot that analyzes, self-verifies, and solves shape-constrained Shikaku puzzles in a single click.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
